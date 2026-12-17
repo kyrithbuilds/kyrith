@@ -118,6 +118,8 @@ jobs:
             --exclude-glob 'admin/**' \
             --exclude admin.kyrithbuilds.com/ \
             --exclude-glob 'admin.kyrithbuilds.com/**' \
+            --exclude snipbeat.kyrithbuilds.com/ \
+            --exclude-glob 'snipbeat.kyrithbuilds.com/**' \
             --exclude-glob 'config.local.php' \
             --exclude-glob '.env' \
             --exclude-glob '.env.*' \
